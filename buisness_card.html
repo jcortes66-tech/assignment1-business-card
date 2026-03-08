@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <title>Janet Cortes Business Card</title>
+
+        <style>
+            body{
+                font-family: 'Indie Flower', cursive;
+                background-color: #d67daee8;
+                text-align: center;
+                margin: 0;
+                padding: 50px;
+            }
+
+            h1, p{
+                color: #721f4ce8;
+                text-shadow: 2px 2px 4px #481430e8;
+            }
+            /*enable 3d effect*/
+            .container{
+                display: flex; /*enables felxbox*/
+                justify-content: center;
+                perspective: 1000px;
+            }
+
+            .card{
+                width: 500px;
+                height: 270px;
+                position: relative; 
+                transition: transform 0.9s;
+                transform-style: preserve-3d;
+            }
+
+            /*front and back card*/
+            .card-front,
+            .card-back{
+                margin-top: 15px;
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px #721f4ce8;
+                padding: 10px;
+                backface-visibility: hidden;
+            }
+
+            /*front design*/
+            .card-front{
+                background-color: #f0cad4;
+                color: #721f4ce8;
+                text-shadow: 2px 2px 4px #481430e8;
+            }
+
+            .profile-pic{
+                width: 90px;
+                height: 120px;
+                border-radius: 50%;/*image circular*/
+                margin-top: 10px;
+                box-shadow: 0 4px 10px #721f4ce8;
+            }
+
+            .front-element1{
+                width: 70px;
+                height: auto;
+                top: 30px;
+                left: 30px;
+                box-shadow: 0 4px 10px #721f4ce8;
+                position: absolute;
+            }
+
+            .front-element2{
+                width: 90px;
+                height: auto;
+                bottom: 30px;
+                right: 30px;
+                position: absolute;
+            }
+
+            
+            .card-front h2{
+                margin: 5px 0 5px;
+            }
+                
+
+            .card-front a{
+                margin-top:10px;
+                background-color: #721f4ce8;
+                color: #ffffff;
+                padding: 8px 15px;
+                border-radius: 8px;
+            }
+
+            .card-front a:hover{
+                background-color: #481430e8;
+            }
+
+            /*back design*/
+            .card-back{
+                margin-top: 15px;
+                background-color: #f0cad4;
+                color: white;
+                text-shadow: 2px 2px 4px #721f4ce8;
+                transform: rotateY(180deg);
+            }
+
+            .card-back button{
+                background-color: #721f4ce8;
+                color: #ffffff;
+                padding: 8px 15px;
+                border-radius: 8px;
+            }
+
+            .card-back button:hover{
+                background-color: #481430e8;
+            }
+
+            /*3d effect on hover*/
+            .container:hover .card{
+                transform: rotateY(180deg);
+            }
+
+            a:focus, button:focus{
+                outline: 3px solid white;
+            }
+        </style>
+    </head>
+    
+    <body>
+        <h1>Janet Cortes Business Card</h1>
+        <p>Hover over the card to see the back!</p>
+        <div class="container">
+            <div class="card">
+                <div class="card-front">
+                    <img src = "Element1.jpg" alt="Element1" class="front-element1"/>
+                    <img src = "Element2.PNG" alt="Element2" class="front-element2"/>
+                    <img src="JanetCardPic.PNG" alt="Janet Cortes" class = "profile-pic"/>
+                    <h2>Janet Cortes</h2>
+                    <p>Computer Science Student</p>
+                    <a href="https://www.linkedin.com/in/janet-cortes-b1b253267/">LinkedIn</a>
+                </div>
+                <div class="card-back">
+                    <p>
+                        Computer Science student interested in IT and cybersecurity. Currently attending California State University, Dominguez Hills. Go Toros!
+
+                    </p>
+                    <p>
+                        Email: janetco131@gmail.com
+                    </p>
+                    <p>
+                        Phone: (310)963-0693
+                    </p>
+                    <button>Contact Me</button>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
